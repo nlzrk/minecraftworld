@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:dropper": 2,
+      "minecraft:lever": 1,
+      "minecraft:brown_egg": 1,
+      "minecraft:redstone": 5,
+      "minecraft:repeater": 2
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:lever": 1,
+      "minecraft:dropper": 2,
+      "minecraft:redstone_wire": 5,
+      "minecraft:repeater": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 6475,
+      "minecraft:inspect_dropper": 3,
+      "minecraft:walk_one_cm": 10127,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 50,
+      "minecraft:play_time": 6475,
+      "minecraft:jump": 168,
+      "minecraft:time_since_death": 6475,
+      "minecraft:sprint_one_cm": 33264,
+      "minecraft:open_chest": 31,
+      "minecraft:fall_one_cm": 9825,
+      "minecraft:total_world_time": 6475,
+      "minecraft:fly_one_cm": 43842,
+      "minecraft:crouch_one_cm": 542,
+      "minecraft:sneak_time": 161
+    },
+    "minecraft:used": {
+      "minecraft:repeater": 2,
+      "minecraft:lever": 1,
+      "minecraft:redstone": 5,
+      "minecraft:stone_pickaxe": 2,
+      "minecraft:dropper": 2,
+      "minecraft:brown_egg": 1,
+      "minecraft:cooked_cod": 3
+    },
+    "minecraft:crafted": {
+      "minecraft:bundle": 1
+    }
+  },
+  "DataVersion": 4903
+}

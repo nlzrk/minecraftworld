@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:diamond_axe": 1,
+      "minecraft:torch": 1,
+      "minecraft:cooked_chicken": 1
+    },
+    "minecraft:mined": {
+      "minecraft:wall_torch": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 4299,
+      "minecraft:walk_one_cm": 17542,
+      "minecraft:leave_game": 3,
+      "minecraft:damage_taken": 589,
+      "minecraft:play_time": 11988,
+      "minecraft:damage_dealt": 101,
+      "minecraft:jump": 67,
+      "minecraft:time_since_death": 4279,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 7748,
+      "minecraft:fall_one_cm": 1525,
+      "minecraft:total_world_time": 11988,
+      "minecraft:fly_one_cm": 10367,
+      "minecraft:deaths": 1
+    },
+    "minecraft:used": {
+      "minecraft:diamond_axe": 3,
+      "minecraft:torch": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:diamond_axe": 1
+    }
+  },
+  "DataVersion": 4903
+}

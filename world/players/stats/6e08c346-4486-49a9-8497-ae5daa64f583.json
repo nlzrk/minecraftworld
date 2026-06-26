@@ -1,0 +1,107 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:diamond_helmet": 1,
+      "minecraft:chorus_fruit": 1,
+      "minecraft:end_stone": 51,
+      "minecraft:cracked_stone_bricks": 1,
+      "minecraft:diamond_sword": 245,
+      "minecraft:diamond_shovel": 1,
+      "minecraft:dried_ghast": 1,
+      "minecraft:cooked_beef": 1,
+      "minecraft:carrot": 37,
+      "minecraft:diamond_pickaxe": 61,
+      "minecraft:stone_bricks": 1,
+      "minecraft:torch": 1,
+      "minecraft:ender_pearl": 8,
+      "minecraft:iron_door": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:iron_door": 1,
+      "minecraft:carrot": 3,
+      "minecraft:white_wool": 1,
+      "minecraft:leather": 17,
+      "minecraft:torch": 1,
+      "minecraft:end_stone": 61,
+      "minecraft:beef": 40,
+      "minecraft:ender_pearl": 15,
+      "minecraft:string": 1,
+      "minecraft:stone_bricks": 1,
+      "minecraft:chorus_fruit": 1,
+      "minecraft:wheat_seeds": 4,
+      "minecraft:diamond": 4,
+      "minecraft:dragon_egg": 1,
+      "minecraft:dried_ghast": 1,
+      "minecraft:mutton": 1,
+      "minecraft:diamond_block": 5,
+      "minecraft:cracked_stone_bricks": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:diamond_boots": 1,
+      "minecraft:diamond": 45,
+      "minecraft:cooked_beef": 40,
+      "minecraft:diamond_shovel": 1,
+      "minecraft:diamond_axe": 1,
+      "minecraft:diamond_pickaxe": 1,
+      "minecraft:diamond_helmet": 1,
+      "minecraft:diamond_chestplate": 1,
+      "minecraft:diamond_sword": 1,
+      "minecraft:air": 0,
+      "minecraft:diamond_leggings": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 1
+    },
+    "minecraft:killed": {
+      "minecraft:enderman": 39,
+      "minecraft:sheep": 1,
+      "minecraft:cow": 18,
+      "minecraft:spider": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:dragon_egg": 1,
+      "minecraft:end_stone": 4,
+      "minecraft:mutton": 1,
+      "minecraft:white_wool": 1
+    },
+    "minecraft:mined": {
+      "minecraft:stone_bricks": 1,
+      "minecraft:end_stone": 58,
+      "minecraft:iron_door": 1,
+      "minecraft:cracked_stone_bricks": 1,
+      "minecraft:dried_ghast": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 151,
+      "minecraft:leave_game": 3,
+      "minecraft:mob_kills": 59,
+      "minecraft:damage_taken": 2773,
+      "minecraft:boat_one_cm": 154988,
+      "minecraft:time_since_death": 130,
+      "minecraft:open_enderchest": 3,
+      "minecraft:total_world_time": 79248,
+      "minecraft:swim_one_cm": 5760,
+      "minecraft:crouch_one_cm": 3110,
+      "minecraft:climb_one_cm": 2646,
+      "minecraft:deaths": 7,
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:walk_one_cm": 260086,
+      "minecraft:horse_one_cm": 758,
+      "minecraft:walk_under_water_one_cm": 2702,
+      "minecraft:play_time": 79248,
+      "minecraft:damage_dealt": 13676,
+      "minecraft:jump": 1033,
+      "minecraft:drop": 7,
+      "minecraft:open_barrel": 5,
+      "minecraft:sprint_one_cm": 198931,
+      "minecraft:open_chest": 105,
+      "minecraft:interact_with_smoker": 3,
+      "minecraft:fall_one_cm": 47809,
+      "minecraft:fly_one_cm": 245725,
+      "minecraft:walk_on_water_one_cm": 2974,
+      "minecraft:sneak_time": 885,
+      "minecraft:interact_with_blast_furnace": 2
+    }
+  },
+  "DataVersion": 4903
+}
